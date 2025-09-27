@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Authentication System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container" id="authBox">
+    <h2 id="formTitle">Login</h2>
+    <form id="authForm">
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter email" required />
+        <div class="error" id="emailError">Please enter a valid email</div>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password" required minlength="6" />
+        <div class="error" id="passwordError">Password must be at least 6 characters</div>
+      </div>
+      <button type="submit" id="submitBtn">Login</button>
+      <p class="switch" id="switchText">
+        Don’t have an account? <a onclick="toggleForm()">Sign Up</a>
+      </p>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
